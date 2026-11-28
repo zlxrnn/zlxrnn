@@ -2,7 +2,7 @@
 SOFTWARE ENGINEERING / 2026
 ```
 
-# Bryan Christian Shine Mokolomban
+# Shine.
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=680&lines=Software+Engineering+Student;Backend+%2F+Full-Stack+Development;Learning+by+Building" alt="Software Engineering Student · Backend / Full-Stack Development · Learning by Building" />
