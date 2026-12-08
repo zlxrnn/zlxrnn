@@ -61,12 +61,12 @@ shine@dev ~ % cat current_focus.txt
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/zlxrnn/dengar.in-2.0">dengar.in 2.0 ↗</a></h4>
+      <h4><a href="https://dengar-in.vercel.app/">dengar.in 2.0 ↗</a></h4>
       <p>Anonymous AI-powered mental well-being companion built as a TypeScript monorepo with a crisis-safety engine and automated testbenches.</p>
       <sub><code>TypeScript</code> · <code>Next.js</code> · <code>PostgreSQL</code> · <code>Supabase</code> · <code>Redis</code> · <code>Docker</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://ashledger.vercel.app">Ashledger ↗</a></h4>
+      <h4><a href="https://ashledger.xeta.biz.id/">Ashledger ↗</a></h4>
       <p>Auditable fire-impact and material loss assessment platform built for DPKP Kota Surabaya under Xeta Innovations.</p>
       <sub><code>TypeScript</code> · <code>Next.js</code> · <code>Vercel</code></sub>
     </td>
@@ -78,7 +78,7 @@ shine@dev ~ % cat current_focus.txt
       <sub><code>TypeScript</code> · <code>Next.js</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/xetainnovationsid/radarai">RadarAI ↗</a></h4>
+      <h4><a href="https://radarai.xeta.biz.id/">RadarAI ↗</a></h4>
       <p>Medical research workspace for managing anonymized DICOM CT scans and reviewing AI model suggestions (Inovboyo Showcase 2026).</p>
       <sub><code>Python</code> · <code>AI</code> · <code>DICOM</code></sub>
     </td>
