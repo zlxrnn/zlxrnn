@@ -10,7 +10,7 @@ SOFTWARE ENGINEERING / 2026
 
 <p align="center">
   <a href="https://github.com/zlxrnn">GitHub ↗</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/bryan-christian-shine-mokolomban-093736370/">LinkedIn ↗</a> &nbsp;·&nbsp;
+  <a href="https://zlxrnn.com">Website ↗</a> &nbsp;·&nbsp;
   <a href="#04--selected-work">Selected Work ↓</a>
 </p>
 
@@ -18,7 +18,7 @@ SOFTWARE ENGINEERING / 2026
 
 ### `01 / PROFILE`
 
-Software Engineering student at Telkom University Surabaya, interested in backend systems and full-stack development. I enjoy building applications, exploring how things work under the hood, and turning what I learn into practical projects.
+Software Engineering student at Telkom University Surabaya, interested in backend systems and full-stack development. I enjoy building web applications, exploring how things work under the hood, and turning what I learn into practical projects.
 
 Currently focused on strengthening my engineering fundamentals and writing software that is reliable, maintainable, and useful.
 
@@ -40,15 +40,15 @@ shine@dev ~ % cat current_focus.txt
 
 **Languages**
 
-`JavaScript` &nbsp; `TypeScript` &nbsp; `Go` &nbsp; `Python` &nbsp; `Java` &nbsp; `C++` &nbsp; `PHP`
+`TypeScript` &nbsp; `JavaScript` &nbsp; `Go` &nbsp; `Python` &nbsp; `Java` &nbsp; `PHP`
 
-**Frameworks & Runtime**
+**Frameworks & UI**
 
-`Node.js` &nbsp; `Next.js` &nbsp; `Vue` &nbsp; `Svelte` &nbsp; `React`
+`Next.js` &nbsp; `React` &nbsp; `Vue` &nbsp; `Svelte` &nbsp; `Tailwind CSS` &nbsp; `Framer Motion`
 
 **Databases & Backend**
 
-`PostgreSQL` &nbsp; `MySQL` &nbsp; `Supabase` 
+`Node.js` &nbsp; `PostgreSQL` &nbsp; `MySQL` &nbsp; `Supabase` &nbsp; `Redis`
 
 **Tools & Platforms**
 
@@ -61,26 +61,26 @@ shine@dev ~ % cat current_focus.txt
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Discord Ecosystem</h4>
-      <p>Building bots and integrations for community management, automation, and event-driven features.</p>
-      <sub><code>TypeScript</code> · <code>Node.js</code> · <code>discord.js</code></sub>
+      <h4><a href="https://github.com/zlxrnn/dengar.in-2.0">dengar.in 2.0 ↗</a></h4>
+      <p>Anonymous AI-powered mental well-being companion built as a TypeScript monorepo with a crisis-safety engine and automated testbenches.</p>
+      <sub><code>TypeScript</code> · <code>Next.js</code> · <code>PostgreSQL</code> · <code>Supabase</code> · <code>Redis</code> · <code>Docker</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>Web Systems</h4>
-      <p>Developing web applications with a focus on APIs, authentication, database design, and deployment.</p>
-      <sub><code>Vue</code> · <code>PostgreSQL</code> · <code>Supabase</code></sub>
+      <h4><a href="https://ashledger.vercel.app">Ashledger ↗</a></h4>
+      <p>Auditable fire-impact and material loss assessment platform built for DPKP Kota Surabaya under Xeta Innovations.</p>
+      <sub><code>TypeScript</code> · <code>Next.js</code> · <code>Vercel</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Developer Tools</h4>
-      <p>Creating small utilities and experiments to explore programming concepts and solve practical problems.</p>
-      <sub><code>Go</code> · <code>JavaScript</code></sub>
+      <h4>Alzaro</h4>
+      <p>Independent admissions and scholarship intelligence platform for Indonesian students targeting NUS and NTU.</p>
+      <sub><code>TypeScript</code> · <code>Next.js</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>Asyncra</h4>
-      <p>Exploring digital product development through a startup concept built around asynchronous collaboration.</p>
-      <sub><code>Product Development</code> · <code>Engineering</code></sub>
+      <h4><a href="https://github.com/xetainnovationsid/radarai">RadarAI ↗</a></h4>
+      <p>Medical research workspace for managing anonymized DICOM CT scans and reviewing AI model suggestions (Inovboyo Showcase 2026).</p>
+      <sub><code>Python</code> · <code>AI</code> · <code>DICOM</code></sub>
     </td>
   </tr>
 </table>
